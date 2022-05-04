@@ -6,6 +6,6 @@ Para esta red se requieren de 256 subredes, divididas en 64 redes para la red LA
 
 ![image](https://user-images.githubusercontent.com/78450717/166406104-b6a725d4-81fe-40f3-8902-a8e27de48275.png)
 
-![image](https://user-images.githubusercontent.com/78450717/166406119-5ecdb291-408f-4e46-8ef1-c9f17e5f0bda.png)
+![image](https://user-images.githubusercontent.com/78450717/166620372-ff5c01d7-2a58-4d11-b164-a375d1f4dc3c.png)
 
 ![image](https://user-images.githubusercontent.com/78450717/166406156-9289cec8-c3eb-4a0c-93cc-3ca93b249372.png)
